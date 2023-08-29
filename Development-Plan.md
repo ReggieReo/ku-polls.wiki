@@ -50,4 +50,4 @@ Technology and Tools
 * Github for source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
 * Github Project for backlog, task planning, and task boards iteration work management.
-* neovim for coding.
+* `neovim` for coding.
