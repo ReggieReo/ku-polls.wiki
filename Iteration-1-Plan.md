@@ -19,4 +19,4 @@ Milestone
 
 Tasks
 ---
-All tasks were recorded on the [Project Board for Iteration 1]().
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/ReggieReo/projects/1/views/2).
