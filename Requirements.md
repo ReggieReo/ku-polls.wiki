@@ -1,5 +1,5 @@
-* Users can view a list of polls that are still open.
-* Users can vote a list of polls that are still open.
-    * Users might need to be logged in.
-* A poll has to have start and end date.
-* Users can view the result of each poll.
+1. The app can display a list of poll questions with multiple-choice answers.
+2. User can select a poll question and vote for a choice. His vote is added to the total.
+3. User can see total votes for each choice in a poll.
+4. Each poll has a publication date (start date) & is visible only on or after this date.
+5. Poll questions and choices can be added or changed using the admin interface.
