@@ -12,7 +12,8 @@ Improving visitor navigation through between pages, page layout, appearance. Ext
 1. Visitor can only access unpublished poll.
 2. Visitor can navigate between page easily.
 3. Setting is now externalized.
-4. The application has a automated test.
+4. The application has an automated test.
+5. Visitor does not have to vote to see a result.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/ReggieReo/projects/1/views/3).
