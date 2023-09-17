@@ -5,3 +5,5 @@
 5. Poll questions and choices can be added or changed using the admin interface.
 6. User cannot access an unpublished poll.
 7. The app has a button to navigate between page.
+8. User must be authenticated to cast a vote.
+9. The app show authenticated user him/her previous vote.
